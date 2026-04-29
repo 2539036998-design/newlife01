@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<!-- namespace 必须等于 Mapper 接口的全限定名 -->
+<mapper namespace="com.group01.newlife01.dao.UserMapper">
+
+    <!--
+         id: 必须等于接口中的方法名 (selectUserById)
+         resultType: 返回值的类型 (User 实体类的全限定名)
+         parameterType: 参数的类型 (Long 或 java.lang.Long，通常可省略)
+    -->
+    <select id="selectUserById" resultType="com.group01.newlife01.entity.User">
+        SELECT
+            *
+        FROM user
+    </select>
+
+</mapper>
